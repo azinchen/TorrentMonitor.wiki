@@ -1,0 +1,1 @@
+[TorrentMonitor](https://github.com/azinchen/TorrentMonitor) · [Версии](https://github.com/azinchen/TorrentMonitor/releases) · [Docker-образ](https://github.com/alfonder/torrentmonitor-dockerized) · [Решение проблем](Troubleshooting)
